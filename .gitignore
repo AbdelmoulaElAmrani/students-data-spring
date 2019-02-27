@@ -26,3 +26,5 @@ HELP.md
 /build/
 
 src/main/resources/application.properties
+config.bat
+node_modules
